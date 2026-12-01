@@ -1,0 +1,5 @@
+interface:
+  display_name: "Camera over USB"
+  short_description: "Drive and debug a physical camera over USB with evidence"
+policy:
+  allow_implicit_invocation: true
