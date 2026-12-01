@@ -1,0 +1,14 @@
+{
+  "name": "camera-usb",
+  "version": "0.1.0",
+  "description": "Drive, test and debug a physical camera over USB: reach it through usbipd/WSL or a container, verified gphoto2 captures, PTP device info, monitor test scenes, and working with the person holding the camera.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Camera over USB",
+    "shortDescription": "Drive a physical camera over USB",
+    "developerName": "ChrAlpha",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/ChrAlpha/camera-usb-agent"
+  }
+}

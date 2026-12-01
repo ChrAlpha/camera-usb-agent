@@ -1,0 +1,14 @@
+{
+  "name": "camera-usb-agent",
+  "owner": { "name": "ChrAlpha" },
+  "metadata": {
+    "description": "Agent skill and tools for driving and debugging a physical camera over USB (PTP)."
+  },
+  "plugins": [
+    {
+      "name": "camera-usb",
+      "source": "./",
+      "description": "Drive, test and debug a physical camera over USB: reach it through usbipd/WSL or a container, verified gphoto2 captures, PTP device info, monitor test scenes, and working with the person holding the camera."
+    }
+  ]
+}

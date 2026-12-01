@@ -1,0 +1,20 @@
+{
+  "name": "camera-usb-agent",
+  "interface": {
+    "displayName": "Camera over USB"
+  },
+  "plugins": [
+    {
+      "name": "camera-usb",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
